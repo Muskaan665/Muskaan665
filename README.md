@@ -1,5 +1,5 @@
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=160&section=header&text=Muskaan%20Tauseef&fontSize=40)
+![header](https://capsule-render.vercel.app/api?type=rounded&color=gradient&height=160&text=Muskaan%20Tauseef&fontSize=40)
 
 # Hi 👋, I'm Muskaan Tauseef
 
