@@ -1,16 +1,39 @@
-## Hi there 👋
 
-<!--
-**Muskaan665/Muskaan665** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=160&section=header&text=Muskaan%20Tauseef&fontSize=40)
 
-Here are some ideas to get you started:
+# Hi 👋, I'm Muskaan Tauseef
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![typing](https://readme-typing-svg.demolab.com?lines=Turning+ideas+into+working+software;Making+algorithms+come+alive;One+bug+closer+to+brilliant&width=500)
+
+## 👩‍💻 About Me
+
+```cpp
+class Muskaan {
+public:
+    string role = "Software Engineering Student";
+    vector<string> skills = {"C++", "Python", "SQLite", "SFML", "Git/GitHub"};
+
+    void goals() {
+        learn("DSA");
+        build("Real-world Projects");
+    }
+};
+```
+
+## 🛠️ Tech Stack
+
+![skills](https://skillicons.dev/icons?i=cpp,python,sqlite,git,github)
+
+## 🚀 Projects
+
+| Project | Description |
+|---|---|
+| [📊 DSA Visualizer](https://github.com/Muskaan665/DSA-Visualizer) | Interactive C++ and SFML app that visualizes data structures and algorithms |
+
+## 📈 GitHub Stats
+
+![streak](https://streak-stats.demolab.com?user=Muskaan665&theme=tokyonight)
+
+## 🔗 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muskaan-tauseef-35922a360)
