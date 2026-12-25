@@ -1,7 +1,7 @@
 
 ![header](https://capsule-render.vercel.app/api?type=rounded&color=gradient&height=160&text=Muskaan%20Tauseef&fontSize=40)
 
-# Hi 👋, I'm Muskaan Tauseef
+# Hi 👋, I'm Muskaan 
 
 ![typing](https://readme-typing-svg.demolab.com?lines=Turning+ideas+into+working+software;Making+algorithms+come+alive;One+bug+closer+to+brilliant&width=500)
 
