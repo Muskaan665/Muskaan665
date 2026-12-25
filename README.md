@@ -29,6 +29,7 @@ public:
 | Project | Description |
 |---|---|
 | [📊 DSA Visualizer](https://github.com/Muskaan665/DSA-Visualizer) | Interactive C++ and SFML app that visualizes data structures and algorithms |
+| [☕ Smart Cafe](https://github.com/Muskaan665/Smart-Cafe-Management-System) | Smart Café Management System built with Python, CustomTkinter and SQLite |
 
 ## 📈 GitHub Stats
 
